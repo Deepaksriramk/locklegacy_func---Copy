@@ -1,0 +1,86 @@
+[dotenv@17.2.3] injecting env (7) from .env -- tip: ???? add access controls to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ???? prevent building .env in docker: https://dotenvx.com/prebuild
+Loading models/index.js with associations...
+Models loaded.
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ??????  specify custom .env file path with { path: '/custom/path/.env' }
+Auth routes loaded.
+Vault routes loaded.
+Will routes loaded.
+Contact routes loaded.
+Verification routes loaded.
+node : D:\React\lockl
+egacy\server\node_mod
+ules\router\lib\route
+.js:228
+At line:1 char:1
++ node src/app.js 
+2>&1 | Out-File 
+-Encoding ASCII 
+error_new.txt
++ 
+~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (D:\Reac   
+ t\lockle...ib\ro    
+ute.js:228:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+        throw new 
+TypeError('argument 
+handler must be a 
+function')
+        ^
+
+TypeError: argument 
+handler must be a 
+function
+    at 
+Route.<computed> [as 
+get] (D:\React\lockle
+gacy\server\node_modu
+les\router\lib\route.
+js:228:15)
+    at 
+Router.<computed> 
+[as get] (D:\React\lo
+cklegacy\server\node_
+modules\router\index.
+js:448:19)
+    at 
+Object.<anonymous> (D
+:\React\locklegacy\se
+rver\src\routes\dashb
+oardRoutes.js:6:8)
+    at 
+Module._compile (node
+:internal/modules/cjs
+/loader:1706:14)
+    at Object..js (no
+de:internal/modules/c
+js/loader:1839:10)
+    at Module.load (n
+ode:internal/modules/
+cjs/loader:1441:32)
+    at 
+Function._load (node:
+internal/modules/cjs/
+loader:1263:12)
+    at TracingChannel
+.traceSync (node:diag
+nostics_channel:322:1
+4)
+    at 
+wrapModuleLoad (node:
+internal/modules/cjs/
+loader:237:24)
+    at 
+Module.require (node:
+internal/modules/cjs/
+loader:1463:12)
+
+Node.js v22.19.0

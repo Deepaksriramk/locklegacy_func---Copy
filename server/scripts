@@ -1,0 +1,23 @@
+const sequelize = require('./src/config/database');
+const { QueryTypes } = require('sequelize');
+
+async function checkColumns() {
+    try {
+        await sequelize.authenticate();
+        const [results, metadata] = await sequelize.query("SHOW COLUMNS FROM Users LIKE 'isVerified'");
+        if (results.length > 0) {
+            console.log('Column isVerified exists.');
+        } else {
+            console.log('Column isVerified MISSING. Attempting to add...');
+            await sequelize.query("ALTER TABLE Users ADD COLUMN isVerified BOOLEAN DEFAULT false;");
+            await sequelize.query("ALTER TABLE Users ADD COLUMN verificationToken VARCHAR(255);");
+            console.log('Columns added successfully.');
+        }
+    } catch (error) {
+        console.error('Error checking columns:', error);
+    } finally {
+        await sequelize.close();
+    }
+}
+
+checkColumns();
